@@ -6,7 +6,7 @@ category: English mystery
 wordpress_id: 10087
 ---
 
-# M.W. Craven, <i>The Final Vow</i> (2025)
+# M. W. Craven, <i>The Final Vow</i> (2025)
 
 ![[images/2025_cover.jpg|250]]
 
